@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        unordered_map<int, int> m;
+        unordered_map<int, int> m; // nums2[i], NG
         stack<int> s;
 
         for (int i = nums2.size() - 1; i >= 0; i--) {
