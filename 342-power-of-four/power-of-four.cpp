@@ -9,7 +9,7 @@ public:
             return false;
         }
 
-        if (n % 4) {
+        if (n % 4 != 0) {
             return false;
         }
 
