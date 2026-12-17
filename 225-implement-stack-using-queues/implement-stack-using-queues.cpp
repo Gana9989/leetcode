@@ -7,7 +7,7 @@ public:
         
     }
     
-    void push(int x) { // O(n)
+    void push(int x) {
         while (!q1.empty()) {
             q2.push(q1.front());
             q1.pop();
