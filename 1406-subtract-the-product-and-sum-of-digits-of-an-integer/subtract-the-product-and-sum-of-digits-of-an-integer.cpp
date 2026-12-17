@@ -8,9 +8,9 @@ public:
             int dig = n % 10;
             sum += dig;
             prod *= dig;
-
             n /= 10;
         }
+
         int res = prod - sum;
 
         return res;
