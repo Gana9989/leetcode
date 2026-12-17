@@ -1,11 +1,12 @@
+
 class Solution {
 public:
     int sumOfSquares(int n) {
         int sum = 0;
 
         while (n > 0) {
-            int dig = n % 10;
-            sum += dig * dig;
+            int digit = n % 10;
+            sum += digit * digit;
             n /= 10;
         }
 
@@ -19,6 +20,7 @@ public:
             seen.insert(n);
             n = sumOfSquares(n);
         }
+
         return n == 1;
     }
 };
