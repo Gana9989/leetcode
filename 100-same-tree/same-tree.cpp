@@ -16,9 +16,9 @@ public:
             return p == q;
         }
 
-        bool isLeftIdentical = isSameTree(p->left, q->left);
-        bool isRightIdentical = isSameTree(p->right, q->right);
+        bool isLeftSame = isSameTree(p->left, q->left);
+        bool isRightSame = isSameTree(p->right, q->right);
 
-        return isLeftIdentical && isRightIdentical && p->val == q->val;
+        return isLeftSame && isRightSame && p->val == q->val;
     }
 };
