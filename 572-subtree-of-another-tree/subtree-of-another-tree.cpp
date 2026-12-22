@@ -16,10 +16,7 @@ public:
             return p == q;
         }
 
-        bool isLeftSame = isIdentical(p->left, q->left);
-        bool isRightSame = isIdentical(p->right, q->right);
-
-        return isLeftSame && isRightSame && p->val == q->val;
+        return isIdentical(p->left, q->left) && isIdentical(p->right, q->right) && p->val == q->val;
     }
 
     bool isSubtree(TreeNode* root, TreeNode* subRoot) {
