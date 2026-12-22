@@ -13,7 +13,7 @@ class Solution {
 public:
     int ans = 0;
 
-    int height(TreeNode* root) {
+    int height(TreeNode* root) { // O(n)
         if (root == NULL) {
             return 0;
         }
