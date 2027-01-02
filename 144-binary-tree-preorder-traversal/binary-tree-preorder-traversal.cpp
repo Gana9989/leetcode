@@ -23,7 +23,6 @@ public:
     vector<int> preorderTraversal(TreeNode* root) {
         vector<int> ans;
         preorder(root, ans);
-
         return ans;
     }
 };
